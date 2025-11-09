@@ -1,0 +1,49 @@
+.registro-container {
+  min-height: 100vh;
+  background: inherit;
+}
+
+.registro-card {
+  border: none;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+.registro-title {
+  color: var(--utl-blue);
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: var(--utl-green);
+  border-color: var(--utl-green);
+  font-weight: 600;
+}
+
+.btn-primary:hover, .btn-primary:disabled {
+  background-color: var(--utl-green-light);
+  border-color: var(--utl-green-light);
+}
+
+.avatar-option {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.3s;
+  background-color: #f0f0f0;
+}
+
+.form-check-input:checked + label .avatar-option {
+  border-color: var(--utl-green);
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(140, 198, 63, 0.7);
+}
+
+.avatar-option:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}

@@ -1,0 +1,27 @@
+:root {
+  --utl-blue: #005a9c;
+  --utl-green: #8cc63f;
+  --utl-blue-dark: #004a80;
+  --utl-green-light: #a5d16a;
+  --background-gradient: linear-gradient(135deg, var(--utl-blue) 0%, var(--utl-green) 100%);
+  --text-light: #f8f9fa;
+  --text-dark: #212529;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--background-gradient);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: var(--text-dark);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

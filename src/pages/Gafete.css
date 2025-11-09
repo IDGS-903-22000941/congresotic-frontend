@@ -1,0 +1,122 @@
+.gafete-container {
+  min-height: 100vh;
+  background: inherit;
+}
+
+.gafete-wrapper {
+  perspective: 1000px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.gafete {
+  width: 100%;
+  height: 600px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+  cursor: pointer;
+}
+
+.gafete.flipped {
+  transform: rotateY(180deg);
+}
+
+.gafete-front,
+.gafete-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.gafete-back {
+  transform: rotateY(180deg);
+}
+
+.gafete-header {
+  background: var(--utl-blue);
+  padding: 20px;
+  border-radius: 15px 15px 0 0;
+  color: white;
+}
+
+.gafete-logo {
+  max-width: 150px;
+  height: auto;
+}
+
+.gafete-body {
+  flex: 1;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.gafete-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid var(--utl-green);
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.gafete-nombre {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--utl-blue);
+  margin-bottom: 5px;
+}
+
+.gafete-apellidos {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.gafete-ocupacion {
+  font-size: 16px;
+  color: #666;
+  font-style: italic;
+}
+
+.gafete-footer {
+  background: var(--utl-blue);
+  padding: 15px;
+  border-radius: 0 0 15px 15px;
+  color: white;
+}
+
+.gafete-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.contact-info {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.contact-info p {
+  margin-bottom: 0.75rem;
+}
+
+.text-primary {
+  color: var(--utl-blue) !important;
+}
+
+@media (max-width: 576px) {
+  .gafete {
+    height: 550px;
+  }
+}
